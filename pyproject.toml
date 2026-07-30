@@ -1,0 +1,11 @@
+[project]
+name = "my-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=2.14.0",
+    "onnxruntime==1.17.0",
+]
